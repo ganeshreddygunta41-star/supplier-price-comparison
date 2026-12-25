@@ -1,3 +1,4 @@
+import csv
 import re
 from openpyxl import load_workbook
 
@@ -79,7 +80,6 @@ for item, records in grouped_items.items():
 
     print("Lowest quoted price:", ranked[0]["supplier"])
     print("Verify shipping terms and specifications.")
-    import csv
 from pathlib import Path
 
 output_folder = Path.home() / "supplier_analysis_private"
