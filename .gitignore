@@ -1,0 +1,18 @@
+# Confidential company data
+Supplier_Price_Comparison.xlsx
+supplier_analysis_private/
+supplier_analysis_report.csv
+
+# Generated reports
+sample_analysis_report.csv
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Excel temporary files
+~$*.xlsx
